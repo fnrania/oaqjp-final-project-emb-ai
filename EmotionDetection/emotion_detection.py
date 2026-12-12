@@ -4,8 +4,7 @@ import requests
 
 
 def emotion_detector(text_to_analyze):
-    """Return the five emofrom emotion_detection import emotion_detector
-emotion_detector("I am so happy I am doing this")tion scores and the dominant emotion for a text."""
+      """Return the five emotion scores and the dominant emotion for a text."""
     url = ("https://sn-watson-emotion.labs.skills.network/v1/"
            "watson.runtime.nlp.v1/NlpService/EmotionPredict")
     headers = {"grpc-metadata-mm-model-id": "emotion_aggregated-workflow_lang_en_stock"}
